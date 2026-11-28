@@ -5,7 +5,7 @@ url: /blog/2026/12/12/crossword-370-fa-la-la-la-la
 categories: [Crosswords]
 ---
 
-![Sophie Anderson, The Song](/images/Sophie-Anderson-The-Song.jpeg)
+![Sophie Anderson, The Song](/images/Sophie-Anderson-The-Song.jpeg "Sophie Anderson, The Song")
 
 ***
 
