@@ -1,6 +1,6 @@
 ---
 title: "Crossword 369: Comparatively Speaking"
-date: 2026-11-28 01:01:00
+date: 2026-11-28 06:01:00
 url: /blog/2026/11/28/crossword-369-comparatively-speaking
 categories: [Crosswords]
 ---
@@ -17,4 +17,10 @@ categories: [Crosswords]
 
 ***Download this fortnight’s crossword:***
 
+[369-Comparatively-Speaking.puz](/s/369-Comparatively-Speaking.puz)
+
+[369-Comparatively-Speaking.pdf](/s/369-Comparatively-Speaking.pdf)
+
 ***Solve this fortnight’s crossword online:***
+
+[369: Comparatively Speaking](/369-comparatively-speaking)
