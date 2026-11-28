@@ -1,6 +1,6 @@
 ---
 title: "369 Comparatively Speaking"
-url: /368-comparatively-speaking
+url: /369-comparatively-speaking
 ---
 
 #  Crossword 369: Comparatively Speaking {.center}
