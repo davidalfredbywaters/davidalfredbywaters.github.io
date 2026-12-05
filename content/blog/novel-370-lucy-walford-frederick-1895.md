@@ -9,7 +9,7 @@ categories: [Novels]
 
 ***
 
-### A virtuous young lady, sent to stay with country relatives, attracts the interest of an unscrupulous barrister and of a good but simple-minded local gentleman.
+### A virtuous young lady, sent to stay with country relatives, attracts the interest of an unscrupulous barrister and of a good but simple-minded local gentleman. 
 
 ***
 
