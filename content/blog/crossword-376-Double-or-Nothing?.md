@@ -5,7 +5,7 @@ url: /blog/2027/3/6/crossword-375-pintails
 categories: [Crosswords]
 ---
 
-![Alfred-Elmore-Much-Ado-About-Nothing.jpg "Alfred Elmore, Much Ado About Nothing")
+![](/images/Alfred-Elmore-Much-Ado-About-Nothing.jpg "Alfred Elmore, Much Ado About Nothing")
 
 ***
 
