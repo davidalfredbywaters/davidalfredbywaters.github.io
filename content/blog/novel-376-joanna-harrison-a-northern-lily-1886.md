@@ -8,7 +8,7 @@ url: /blog/2027/2/27/novel-376-joanna-harrison-a-northern-lily-1886
 
 ***
 
-### A young Scottish lady goes to live with an aunt in England upon her father's remarriage.
+### A young Scottish lady goes to live with an aunt in England upon her father’s remarriage.
 
 ***
 
