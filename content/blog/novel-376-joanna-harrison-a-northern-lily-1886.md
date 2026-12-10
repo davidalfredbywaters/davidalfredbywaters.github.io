@@ -14,9 +14,9 @@ url: /blog/2027/2/27/novel-376-joanna-harrison-a-northern-lily-1886
 
 *Joanna Harrison seems to have left no trace of her existence behind aside from this one fine novel.*
 
-"one of the most touching things we have lately read"; "her men and women talk exactly as people do talk, and in their talk reveal the great variety of their characters" * Athenaeum*, October 9, 1886.
+“One of the most touching things we have lately read”; “her men and women talk exactly as people do talk, and in their talk reveal the great variety of their characters.” *Athenaeum*, October 9, 1886.
 
-One character "one of the most interesting creations in recent fiction"; has "but little plot" and what there is is sad; mostly "social sketches" some of which are "very good"; "In every respect . . . deserving of high commendation" *Spectator*, October 9, 1886.
+One character “one of the most interesting creations in recent fiction”; the novel has “but little plot” and what there is is sad; it is made up mostly “social sketches,” some of which are “very good”; “In every respect . . . deserving of high commendation.” *Spectator*, October 9, 1886.
 
 ***Download this fortnight’s novel:***
 
