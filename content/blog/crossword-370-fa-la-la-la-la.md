@@ -15,4 +15,11 @@ categories: [Crosswords]
 
 ***Download this fortnight’s crossword:***
 
+[370-Fa-La-La-La-La.puz](/s/370-Fa-La-La-La-La.puz)
+
+[370-Fa-La-La-La-La.pdf](/s/370-Fa-La-La-La-La.pdf)
+
+
 ***Solve this fortnight’s crossword online***
+
+[370: Fa La La La La](/370-fa-la-la-la-la)
