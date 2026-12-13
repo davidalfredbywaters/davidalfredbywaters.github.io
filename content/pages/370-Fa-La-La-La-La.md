@@ -1,9 +1,9 @@
 ---
 title: "370 Fa La La La La"
-url: /370-Fa-La-La-La-La
+url: /370-fa-la-la-la-la
 ---
 
-#  Crossword 370: Comparatively Speaking {.center}
+#  Crossword 370: Fa La La La La {.center}
 
 <div class="embed">
 <<script id="pm-script" src="https://puzzleme.amuselabs.com/pmm/js/puzzleme-embed.js"></script>
