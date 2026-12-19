@@ -1,7 +1,7 @@
 ---
 title: "Crossword 376: Double or Nothing?"
 date: 2027-03-06 06:01:00
-url: /blog/2027/3/6/crossword-375-pintails
+url: /blog/2027/3/6/crossword-376-double-or-nothing?
 categories: [Crosswords]
 ---
 
