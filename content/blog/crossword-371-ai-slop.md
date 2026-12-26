@@ -15,4 +15,10 @@ categories: [Crosswords]
 
 ***Download this fortnight’s crossword:***
 
+[371-AI-Slop.puz](/s/370-AI-Slop.puz)
+
+[371-AI-Slop.pdf](/s/370-AI-Slop.pdf)
+
 ***Solve this fortnight’s crossword online:***
+
+[371: AI Slop](/371-ai-slop)
