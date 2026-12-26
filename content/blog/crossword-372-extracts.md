@@ -5,7 +5,7 @@ url: /blog/2027/1/9/crossword-372-extracts
 categories: [Crosswords]
 ---
 
-![Albert Joseph Moore, The Laboratory](/images/Albert-Joseph-Moore-The-Laboratory.jpeg "Albert Joseph Moore, The Laboratory")
+![Albert Joseph Moore, The Laboratory](/images/Albert-Joseph-Moore-The-Laboratory.jpeg "John Collier, The Laboratory")
 
 ***
 

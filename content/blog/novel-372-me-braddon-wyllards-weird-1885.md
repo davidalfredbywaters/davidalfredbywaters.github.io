@@ -4,7 +4,7 @@ date: 2027-01-02 06:01:00
 url: /blog/2027/1/2/novel-372-me-braddon-wyllards-weird-1885
 ---
 
-![Stanhope Alexander Forbes, The Terminus, Penzance Station, Cornwall](/images/Stanhope-Alexander-Forbes-The-Terminus-Penzance-Station-Cornwall-.jpeg "Stanhope Alexander Forbes, The Terminus, Penzance Station, Cornwall")
+![Stanhope Alexander Forbes, The Terminus, Penzance Station, Cornwall](/images/Stanhope_Forbes_The_Terminus,_Penzance_Station,_Cornwall_1925.jpg "Stanhope Alexander Forbes, The Terminus, Penzance Station, Cornwall")
 
 ***
 
